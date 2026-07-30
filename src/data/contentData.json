@@ -1,0 +1,94 @@
+{
+  "slide1": {
+    "primaryTitle": "Bắc Uyên Thịnh Thế",
+    "subtitle": "Vạn dặm phồn hoa",
+    "chineseText": "国运昌隆数百载，疆域安定，市井繁华，天下共沐太平盛世。",
+    "vietnameseText": "Mấy trăm năm quốc vận hưng long, cõi bờ yên ổn, phố thị phồn hoa, thiên hạ cùng hưởng một thời thái bình.",
+    "background": "/src/assets/images/s1_background_hero_01_1785389815171.jpg"
+  },
+  "slide2": {
+    "body": "Trải qua nhiều đời đế vương trị vì, Bắc Uyên lấy nông canh làm gốc, thương nghiệp làm thịnh, luật pháp nghiêm minh, triều cương ổn định. Châu quận đông đúc, thành trì kiên cố, bách tính an cư, quốc lực hưng thịnh suốt nhiều thế hệ.",
+    "background": "/src/assets/images/s2_background_cinematic_01_1785389827661.jpg"
+  },
+  "slide3": {
+    "primaryTitle": "Mục lục",
+    "sections": {
+      "context": {
+        "id": "context",
+        "title": "Bối cảnh",
+        "content": [
+          "Bắc Uyên là một đại quốc nằm giữa đồng bằng và lưu vực các con sông lớn, phía bắc tựa dãy núi cao, phía nam thông thương với nhiều châu quận, phía đông giáp biển, phía tây tiếp giáp vùng cao nguyên và biên tái. Nhờ địa thế thuận lợi, đất đai màu mỡ, giao thông thủy bộ phát triển, Bắc Uyên từ lâu đã trở thành trung tâm kinh tế và chính trị của thiên hạ.",
+          "Quốc gia được khai sáng cách đây hơn bốn trăm năm, trải qua nhiều triều đại kế tục. Dẫu từng có thời kỳ phân tranh, song sau khi thiên hạ thống nhất, các đời quân vương đều lấy nông nghiệp làm căn bản, thương nghiệp làm huyết mạch, luật pháp làm khuôn phép để trị quốc. Nhờ đó, quốc lực ngày một cường thịnh, xã tắc ổn định, bách tính an cư lạc nghiệp.",
+          "Kinh thành đặt tại Thượng Kinh, nơi hội tụ triều đình, phủ đệ quý tộc cùng các thương hội lớn nhỏ. Từ đây, quan lộ và thủy đạo tỏa đi khắp châu quận, kết nối hàng trăm thành trì, bến cảng và vùng sản xuất. Chợ búa đông đúc quanh năm, thương nhân từ các nước lân bang cũng thường xuyên qua lại giao thương.",
+          "Trong nước chia thành nhiều châu, dưới châu là phủ, huyện và trấn. Mỗi địa phương đều có quan lại do triều đình bổ nhiệm, chịu trách nhiệm cai quản dân sinh, thuế khóa và trị an. Biên cương đóng quân thường trực nhằm phòng ngừa ngoại địch và bảo vệ tuyến thương lộ.",
+          "Xã hội Bắc Uyên phân tầng rõ rệt. Hoàng thất đứng đầu thiên hạ, dưới là các thế gia vọng tộc, quan lại, sĩ tử, thương nhân, nông hộ và thợ thủ công. Tuy xuất thân khác biệt, nhưng người có tài vẫn có thể bước vào quan trường thông qua khoa cử. Bởi vậy, việc học được đề cao, thư viện, học cung và tư thục hiện diện khắp nơi.",
+          "Nền kinh tế lấy canh tác lúa nước, dâu tằm, trà, gốm sứ, dệt lụa và luyện sắt làm chủ đạo. Các thương cảng cùng tuyến đường bộ nối liền bốn phương khiến hàng hóa lưu thông không ngừng, góp phần tạo nên thời kỳ \"Vạn dặm phồn hoa\", khi phố thị đèn đuốc suốt đêm, dân cư đông đúc, quốc khố sung túc và thiên hạ hưởng thái bình đã nhiều thế hệ.",
+          "Dẫu bề ngoài là một thời đại hưng thịnh, triều đình vẫn âm thầm tồn tại những cuộc tranh đấu giữa các thế gia, quyền thần và hoàng tộc. Sau lớp màn thái bình ấy là vô số mưu lược, ân oán và lợi ích đan xen, đủ để làm xoay chuyển vận mệnh của cả một vương triều."
+        ]
+      },
+      "laws": {
+        "id": "laws",
+        "title": "Luật lệ",
+        "content": [
+          "Luật lệ Bắc Uyên",
+          "法立则国安，礼明则民和。",
+          "Pháp nghiêm thì nước yên, lễ sáng thì dân hòa.",
+          "Bắc Uyên lấy pháp trị làm gốc, lễ giáo làm nền. Từ hoàng thân quốc thích đến lê dân bách tính đều phải tuân theo quốc pháp. Quan lại phạm tội xử nặng hơn thường dân, nhằm giữ gìn phép nước và uy tín triều đình.",
+          "I. Hoàng quyền\nHoàng đế là người đứng đầu thiên hạ, nắm toàn bộ quân quyền, chính quyền và quyền ban hành luật pháp.\nChiếu thư đóng ngọc tỷ có hiệu lực trên toàn quốc.\nMọi hành vi giả truyền thánh chỉ hoặc mạo danh hoàng thất đều bị xử trọng tội.",
+          "II. Quan chế\nQuan viên phải thông qua khoa cử hoặc được triều đình bổ nhiệm.\nNghiêm cấm mua quan bán tước, nhận hối lộ hay lạm dụng chức quyền.\nQuan lại nếu tham ô, bao che hoặc làm oan dân sẽ bị bãi chức, tịch thu gia sản, tùy mức độ mà lưu đày hoặc xử tử.",
+          "III. Hộ tịch\nMọi hộ gia đình đều phải đăng ký nhân khẩu.\nSinh, tử, hôn phối, nhận con nuôi và chuyển hộ khẩu đều phải báo quan phủ.\nNgười không có hộ tịch hoặc làm giả thân phận sẽ bị điều tra và xử phạt.",
+          "IV. Hôn phối\nHôn sự phải có sính lễ, hôn thư và được quan phủ xác nhận.\nCấm cưỡng hôn, ép hôn hoặc mua bán hôn nhân.\nHôn nhân giữa những người có huyết thống gần bị nghiêm cấm.\nLy hôn phải có sự đồng thuận hoặc phán quyết của nha môn.",
+          "V. Thương mại\nThương nhân phải nộp thuế theo quy định.\nHàng giả, cân thiếu, gian lận giá cả đều bị xử phạt.\nNghiêm cấm buôn bán vũ khí, quân nhu và vật phẩm cấm khi chưa có lệnh của triều đình.\nCác thương hội phải chịu sự quản lý của quan địa phương.",
+          "VI. Điền địa\nRuộng đất được ghi chép rõ trong địa bạ.\nTự ý chiếm đoạt công điền hoặc sửa đổi ranh giới sẽ bị tịch thu đất và xử phạt.\nTranh chấp đất đai do nha môn địa phương xét xử.",
+          "VII. Hình luật\nTrộm cắp, cướp bóc, giết người, phóng hỏa và phản quốc là trọng tội.\nMức hình phạt chia thành nhiều cấp: phạt tiền, đánh trượng, lao dịch, lưu đày, tịch thu gia sản và xử tử.\nNgười tự thú hoặc lập công chuộc tội có thể được giảm án theo luật.",
+          "VIII. Quân luật\nNam tử đến tuổi quy định có thể bị trưng binh khi quốc gia cần.\nĐào ngũ, phản bội quân đội hoặc tiết lộ quân cơ đều là tội nặng.\nQuân sĩ lập đại công được ban thưởng đất đai, tước vị hoặc miễn thuế cho gia quyến.",
+          "IX. Khoa cử\nKhoa cử tổ chức định kỳ để tuyển chọn hiền tài.\nGian lận trong thi cử, mua bán đề thi hoặc mạo danh thí sinh đều bị cấm thi vĩnh viễn, nặng thì xử theo hình luật.\nNgười đỗ đạt được bổ nhiệm tùy theo thứ bậc và năng lực.",
+          "X. Tập tục và lễ nghi\nQuốc tang, tế lễ và các đại điển phải tuân theo nghi lễ triều đình.\nCấm xúc phạm tông miếu, lăng tẩm và các công trình của hoàng gia.\nDân chúng được tự do giữ gìn phong tục địa phương, miễn không trái quốc pháp.",
+          "Quốc huấn Bắc Uyên\nThượng tôn quốc pháp, kính trọng lễ nghi.\nLấy dân làm gốc, lấy tín lập quốc.\nNgười thiện được thưởng, kẻ ác chịu hình.\nQuan thanh thì nước thịnh, dân an thì quốc cường.",
+          "Bộ luật của Bắc Uyên được các đời quân vương bổ sung nhưng không thay đổi cốt lõi: \"Pháp không vị thân, thưởng phạt phân minh.\" Nhờ đó, suốt nhiều thế hệ, quốc gia duy trì được trật tự, thương nghiệp phát triển và xã hội ổn định trong thời kỳ \"Vạn dặm phồn hoa.\""
+        ]
+      },
+      "families": {
+        "id": "families",
+        "title": "Gia tộc",
+        "content": [
+          "Nếu Bắc Uyên là một quốc gia đang ở thời kỳ cực thịnh, thì các thế gia không chỉ là gia tộc giàu có mà còn nắm giữ quyền lực về chính trị, quân sự, thương nghiệp, học thuật. Dưới đây là một hệ thống gồm 5 đại gia tộc cân bằng thế lực, đủ để tạo nên những cuộc tranh đấu nhưng vẫn giữ được cục diện thái bình.",
+          "Ngũ Đại Thế Gia Bắc Uyên\n五大世家，共辅山河。\nNgũ đại thế gia, cùng chống đỡ giang sơn.",
+          "Từ khi Bắc Uyên lập quốc, năm đại gia tộc đã nhiều đời phò tá triều đình. Mỗi gia tộc đều sở hữu thế lực riêng, ảnh hưởng đến từng mặt của quốc gia. Bề ngoài hòa thuận, song sau lưng luôn tồn tại sự cạnh tranh về danh vọng, quyền lực và lợi ích.",
+          "❶ Thẩm Gia (沈氏)\nDanh xưng: Đệ nhất văn thần thế gia\nTrụ sở: Thanh Châu\nLĩnh vực: Quan văn, Nội các, Hàn lâm viện, Giáo dục và khoa cử\nĐặc điểm: Thẩm gia nổi tiếng là dòng họ có nhiều Trạng nguyên, Tiến sĩ và Tể tướng nhất Bắc Uyên. Con cháu từ nhỏ đã học kinh sử, lấy \"văn trị thiên hạ\" làm gia huấn. Gia tộc ít can dự quân sự nhưng ảnh hưởng rất lớn đến triều chính. Mỗi kỳ khoa cử đều có không ít sĩ tử xuất thân từ Thẩm gia hoặc môn sinh của họ.\nGia huấn: 修身、齐家、治国、安天下。 (Tu thân, tề gia, trị quốc, an thiên hạ.)\nBiểu tượng: Bạch mai.",
+          "❷ Nghiêm Gia (严氏)\nDanh xưng: Đệ nhất thương tộc\nTrụ sở: Giang Châu\nLĩnh vực: Thương hội, Vận tải đường thủy, Ngân khố, Tơ lụa, Trà, Muối\nĐặc điểm: Gần bảy phần mười việc giao thương trong thiên hạ đều ít nhiều liên quan đến Nghiêm gia. Họ sở hữu thương đội trải khắp Bắc Uyên, nắm giữ kho bạc và hệ thống tiêu cục lớn nhất cả nước. Gia tộc không giữ chức quan quá cao để tránh điều tiếng, nhưng sức ảnh hưởng về tài chính khiến cả triều đình cũng phải kiêng dè.\nGia huấn: 信义立商，道义生财。 (Lấy chữ tín lập nghiệp, lấy đạo nghĩa sinh tài.)\nBiểu tượng: Kim ngân hoa.",
+          "❸ Tần Gia (秦氏)\nDanh xưng: Đệ nhất võ môn\nTrụ sở: Bắc Quan\nLĩnh vực: Biên quân, Kỵ binh, Quân khí, Phòng thủ biên giới\nĐặc điểm: Tần gia nhiều đời trấn thủ phương bắc, danh tướng xuất hiện không dứt. Gia phong nghiêm khắc, con cháu từ nhỏ đã luyện cung mã và binh pháp. Trong dân gian có câu: \"Thiên hạ loạn, tìm Tần gia.\" Bởi mỗi khi biên cương có chiến sự, người đầu tiên được triệu về kinh thường là người của Tần gia.\nGia huấn: 宁死不退，忠义报国。 (Thà chết không lui, lấy trung nghĩa báo quốc.)\nBiểu tượng: Hắc ưng.",
+          "❹ Cố Gia (顾氏)\nDanh xưng: Đệ nhất y dược thế gia\nTrụ sở: Dược Châu\nLĩnh vực: Thái y viện, Dược liệu, Chẩn trị, Trồng thuốc\nĐặc điểm: Cố gia là gia tộc duy nhất được phép quản lý nhiều dược điền và cung ứng dược liệu cho triều đình. Con cháu đều học y từ nhỏ, nhiều người giữ chức Ngự y trong cung. Gia tộc không tranh quyền nhưng được tất cả thế lực tôn trọng vì ân tình cứu người trải khắp thiên hạ.\nGia huấn: 医者仁心，济世救人。 (Y giả nhân tâm, cứu đời cứu người.)\nBiểu tượng: Bạch liên.",
+          "❺ Lục Gia (陆氏)\nDanh xưng: Đệ nhất danh môn vọng tộc\nTrụ sở: Thượng Kinh\nLĩnh vực: Quý tộc, Ngoại giao, Lễ nghi, Hoàng thất\nĐặc điểm: Lục gia nhiều đời thông hôn với hoàng thất, nắm giữ các chức vụ liên quan đến lễ chế, tông thất và ngoại giao. Tuy quân quyền và tài lực không bằng Tần gia hay Nghiêm gia, nhưng địa vị trong triều vô cùng đặc biệt. Không ít Hoàng hậu, Quý phi, Vương phi đều xuất thân từ Lục gia. Gia tộc nổi tiếng bởi quy củ nghiêm ngặt, coi trọng lễ nghĩa và gia phong.\nGia huấn: 礼立其身，德传后世。 (Lấy lễ lập thân, lấy đức truyền đời.)\nBiểu tượng: Kim quế."
+        ]
+      },
+      "map": {
+        "id": "map",
+        "title": "Bản đồ",
+        "content": [
+          "                    BẮC",
+          "             ╔════════════╗",
+          "             ║  Bắc Quan  ║",
+          "             ╚═════╤══════╝",
+          "                   │",
+          "        ╔══════════╧══════════╗",
+          "        ║      Thượng Kinh     ║",
+          "        ╚══════╤══════╤════════╝",
+          "               │      │",
+          "      Thanh Châu     Giang Châu ───── Đông Hải Châu",
+          "               │",
+          "         Dược Châu",
+          "               │",
+          "          Tây Lăng Châu",
+          "                    NAM"
+        ]
+      }
+    }
+  },
+  "slide4": {
+    "primaryTitle": "BẮC UYÊN",
+    "primaryTitle2": "THỊNH THẾ",
+    "subtitle": "VẠN DẶM PHỒN HOA",
+    "backgroundLayer": "/src/assets/images/s4_footer_fog_mist_01_1785389840684.jpg"
+  }
+}

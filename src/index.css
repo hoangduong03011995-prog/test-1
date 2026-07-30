@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-bg: #0f172a;
+  --color-card-bg: #2d467f;
+  --color-accent: #4c74d4;
+
+  --font-hero: "Oswald", sans-serif;
+  --font-serif: "Libertinus Serif", serif;
+  --font-chinese: "Noto Serif TC", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-deep-bg text-white font-serif antialiased;
+  }
+}
+
+.glass-card {
+  background-color: rgba(45, 70, 127, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(76, 116, 212, 0.25);
+  border-radius: 4px;
+}
+
+.glass-card:hover, .glass-card.active {
+  border-color: #4c74d4;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(76, 116, 212, 0.35);
+  transition: all 0.3s ease;
+}
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(76, 116, 212, 0.5);
+}
+
+/* Custom Scrollbar for Bento Detail */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(76, 116, 212, 0.5);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(76, 116, 212, 0.8);
+}
